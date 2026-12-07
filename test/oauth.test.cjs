@@ -26,3 +26,10 @@ test('returns a cancellation without exchanging an authorization code', () => {
   const raw = `koluva-repair://auth?error=access_denied&state=${pending.state}`;
   assert.deepEqual(oauth.acceptOAuthCallback(raw, pending), { cancelled: true });
 });
+
+require('node:test')('solo el callback con el state pendiente lo limpia', () => {
+  const assert = require('node:assert/strict'), { matchesPending } = require('../electron/oauth.cjs');
+  assert.equal(matchesPending('koluva-repair://auth?state=abc', { state: 'abc' }), true);
+  for (const url of ['koluva-repair://auth?state=zzz', 'koluva-repair://auth', 'no url']) assert.equal(matchesPending(url, { state: 'abc' }), false);
+  assert.equal(matchesPending('koluva-repair://auth', null), false);
+});

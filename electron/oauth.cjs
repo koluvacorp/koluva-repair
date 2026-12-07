@@ -22,4 +22,9 @@ function acceptOAuthCallback(rawUrl, pending, now = Date.now()) {
   return { code, verifier: pending.verifier };
 }
 
-module.exports = { beginOAuth, acceptOAuthCallback };
+// Un callback ajeno o viejo no debe borrar el login pendiente.
+function matchesPending(rawUrl, pending) {
+  try { return !!pending?.state && new URL(rawUrl).searchParams.get('state') === pending.state; } catch { return false; }
+}
+
+module.exports = { beginOAuth, acceptOAuthCallback, matchesPending };
