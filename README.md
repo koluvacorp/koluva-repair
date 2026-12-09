@@ -2,6 +2,12 @@
 
 Koluva Repair is a Windows desktop app for repair shops. It manages temporary customer details, work orders, dated progress, corrections, estimates, parts, evidence and printable intake/work sheets for phones, computers, consoles and other repairable equipment.
 
+## Version 1.0.8
+
+- Backups include attachments; photos are kept per order; backups survive a damaged file.
+- Fixes import safety, local dates, search and sign-in. Adds “Copy customer update”.
+- [Download the Windows x64 installer](https://github.com/koluvacorp/koluva-repair/releases/download/repair-v1.0.8/KoluvaRepair-1.0.8-Windows-x64-Setup.exe).
+
 ## Version 1.0.7
 
 - Migrates the old default motion preference to enabled, fixing silent animations after updates; explicit Off and new Follow Windows choices are preserved.

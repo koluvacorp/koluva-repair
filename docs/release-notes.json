@@ -52,5 +52,11 @@
     "en": "First functional Windows preview of Koluva Repair. Includes work orders, dated history, versioned estimates, parts inventory, printable work sheets, attachments, local backups and four languages. Accounts and paid plans are not connected yet.",
     "pt": "Primeira prévia funcional do Koluva Repair para Windows. Inclui ordens, histórico datado, orçamentos versionados, estoque de peças, fichas para impressão, anexos, backups locais e quatro idiomas. Contas e planos pagos ainda não estão conectados.",
     "fr": "Première préversion fonctionnelle de Koluva Repair pour Windows. Inclut les ordres, l’historique daté, les devis versionnés, le stock de pièces, les fiches imprimables, les pièces jointes, les sauvegardes locales et quatre langues. Les comptes et offres payantes ne sont pas encore connectés."
+  },
+  "1.0.8": {
+    "es": "Las copias de seguridad incluyen los adjuntos, las fotos se guardan por orden y las copias se protegen ante un archivo dañado. Corrige la seguridad al importar datos, las fechas en hora local, la búsqueda y el inicio de sesión. Nuevo botón «Copiar aviso al cliente».",
+    "en": "Backups include attachments, photos are kept per order, and backups are protected when a file is damaged. Fixes import safety, local dates, search and sign-in. New “Copy customer update” button.",
+    "pt": "Os backups incluem os anexos, as fotos são guardadas por ordem e as cópias ficam protegidas diante de um arquivo danificado. Corrige a segurança na importação, as datas locais, a busca e o login. Novo botão “Copiar aviso ao cliente”.",
+    "fr": "Les sauvegardes incluent les pièces jointes, les photos sont conservées par ordre et les copies sont protégées en cas de fichier endommagé. Corrige la sécurité à l’importation, les dates locales, la recherche et la connexion. Nouveau bouton « Copier le message client »."
   }
 }

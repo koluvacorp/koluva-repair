@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.0.8 — Copias con adjuntos y correcciones de auditoría
+
+- Backups con adjuntos, fotos por orden y copias protegidas ante archivo corrupto.
+- Cierra inyección HTML por ids importados; fechas locales, búsqueda y OAuth.
+- «Copiar aviso al cliente».
+
 ## 1.0.7 — Corrige preferencias de movimiento heredadas
 
 - Corrige la causa del silencio en instalaciones actualizadas: el valor `system` antiguo era el predeterminado y podía suprimir toda la animación cuando Windows reducía el movimiento.
