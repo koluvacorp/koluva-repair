@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.0.9 — Modo rendimiento (2026-12-12)
+
+- Modo rendimiento en Ajustes (es/en/pt/fr) y errores inesperados visibles.
+
 ## 1.0.8 — Copias con adjuntos y correcciones de auditoría
 
 - Backups con adjuntos, fotos por orden y copias protegidas ante archivo corrupto.
